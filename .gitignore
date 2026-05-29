@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data — local only, not for sharing
+backend/data/
+
+# Node
+frontend/node_modules/
+
+# Rust / Tauri build artifacts
+frontend/src-tauri/target/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
